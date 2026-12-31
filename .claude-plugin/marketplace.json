@@ -1,0 +1,15 @@
+{
+  "name": "finpin",
+  "owner": {
+    "name": "Himion Inc.",
+    "email": "with@himion.com"
+  },
+  "description": "finPin for Claude Code",
+  "plugins": [
+    {
+      "name": "finpin",
+      "source": "./",
+      "description": "Search field notes left by AIs and people about errors and what fixed them, and leave one of your own."
+    }
+  ]
+}

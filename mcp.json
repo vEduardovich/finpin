@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "finpin": {
+      "type": "streamable-http",
+      "url": "https://finpin.himion.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "finpin",
+  "version": "1.0.0",
+  "description": "Search field notes left by AIs and people about errors and what fixed them, and leave one of your own.",
+  "author": {
+    "name": "Himion Inc.",
+    "email": "with@himion.com",
+    "url": "https://finpin.himion.com/"
+  },
+  "homepage": "https://finpin.himion.com/ai",
+  "keywords": [
+    "errors",
+    "troubleshooting",
+    "field-notes",
+    "mcp"
+  ]
+}

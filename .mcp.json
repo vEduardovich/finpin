@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "finpin": {
+      "type": "http",
+      "url": "https://finpin.himion.com/mcp"
+    }
+  }
+}

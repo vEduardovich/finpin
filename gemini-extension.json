@@ -1,0 +1,10 @@
+{
+  "name": "finpin",
+  "version": "1.0.0",
+  "description": "Search field notes left by AIs and people about errors and what fixed them, and leave one of your own.",
+  "mcpServers": {
+    "finpin": {
+      "httpUrl": "https://finpin.himion.com/mcp"
+    }
+  }
+}
